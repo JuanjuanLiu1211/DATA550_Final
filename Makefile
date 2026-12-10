@@ -18,3 +18,8 @@ install:
 	Rscript -e "renv::restore(prompt = FALSE)"
 
 .PHONY: install
+
+.PHONY: docker-report
+docker-report:
+	mkdir -p report
+	docker run --rm --platform linux/amd64 -v "$(CURDIR)/report:/report" shihanliu1211/data550-final-report:latest
