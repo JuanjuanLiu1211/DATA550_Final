@@ -38,3 +38,5 @@ make docker-report
 ```
 
 You can run this command directly without building the image first. Docker pulls the image from DockerHub if it is missing locally. The Makefile creates a local `report/` directory and mounts it at `/report` inside the container. When the command finishes, open `report/Final.html` to view the heart disease analysis.
+
+On Windows (Git Bash), run `make docker-report-windows` instead of `make docker-report`.

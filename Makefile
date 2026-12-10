@@ -23,3 +23,8 @@ install:
 docker-report:
 	mkdir -p report
 	docker run --rm --platform linux/amd64 -v "$(CURDIR)/report:/report" shihanliu1211/data550-final-report:latest
+
+.PHONY: docker-report-windows
+docker-report-windows:
+	mkdir -p report
+	docker run --rm --platform linux/amd64 -v "/$$(pwd)/report:/report" shihanliu1211/data550-final-report:latest
